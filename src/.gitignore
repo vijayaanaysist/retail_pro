@@ -1,8 +1,9 @@
+retail_env/
 rasa_env/
-venv/
 __pycache__/
 *.pyc
 *.pyd
 *.dll
-*.h5
-.env
+*.log
+*.ipynb_checkpoints/
+visual.twb
