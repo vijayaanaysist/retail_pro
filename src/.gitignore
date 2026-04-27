@@ -7,3 +7,7 @@ __pycache__/
 *.log
 *.ipynb_checkpoints/
 visual.twb
+retail_env/
+__pycache__/
+*.pyc
+.env
